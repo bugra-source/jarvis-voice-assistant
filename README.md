@@ -84,4 +84,4 @@ Python · SpeechRecognition · PyAudio · edge-tts · pygame · Google Gemini AP
 
 ## Author
 
-**Hasan Buğra Kıbık** · [LinkedIn](https://www.linkedin.com/in/hasan-buğra-kıbık-eng) · [GitHub](https://github.com/bugra-source)
+**Hasan Buğra Kıbık** · [LinkedIn](https://www.linkedin.com/in/hasan-bugra-kibik-ceng) · [GitHub](https://github.com/bugra-source)
