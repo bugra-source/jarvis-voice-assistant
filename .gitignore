@@ -1,0 +1,17 @@
+# Gizli bilgiler
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Geçici ses dosyası
+temp_voice.mp3
+
+# Editör / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

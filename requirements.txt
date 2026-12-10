@@ -1,0 +1,7 @@
+SpeechRecognition
+PyAudio
+edge-tts
+pygame
+feedparser
+google-generativeai
+python-dotenv
